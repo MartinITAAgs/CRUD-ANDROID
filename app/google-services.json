@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "338660401087",
+    "firebase_url": "https://elcrud-default-rtdb.europe-west1.firebasedatabase.app",
+    "project_id": "elcrud",
+    "storage_bucket": "elcrud.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:338660401087:android:9c5f5fc0a8a32065c6cb0a",
+        "android_client_info": {
+          "package_name": "com.example.crud"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDyBts7T0ZO3THJsDovGC0vuqqkMoWqZ94"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
